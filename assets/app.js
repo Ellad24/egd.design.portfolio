@@ -140,9 +140,9 @@ const PROJECTS = [
 ];
 
 const CATS = {
-  medical: { label: "Medical & Accessibility", color: "#2340c8" },
-  wood:    { label: "Woodwork",                color: "#b5623a" },
-  graphic: { label: "Graphic",                 color: "#6b4de6" }
+  medical: { label: "Medical & Accessibility", color: "#222222" },
+  wood:    { label: "Woodwork",                color: "#222222" },
+  graphic: { label: "Graphic",                 color: "#222222" }
 };
 
 /* ---------- tiny helpers ---------- */
@@ -979,23 +979,17 @@ function initCharacterSequence() {
    ========================================================= */
 document.addEventListener("DOMContentLoaded", () => {
   $$("#yr").forEach(el => el.textContent = new Date().getFullYear());
-  renderWork();
-  renderFeatured();
+  if (!document.body.classList.contains("editorial-page")) {
+    renderWork(); renderFeatured(); initModalTriggers(); initReveal();
+    if ($(".hammer-cursor")) initHammerPageCursor("#mini-carousel-stage"); else initCursor();
+    initMagnetic(); initHeader(); initMarquee(); initHeroHint(); initCharacterSequence();
+    initAboutMe(); initMiniCarousel(); initBubbles(); initPageTransition();
+    return;
+  }
+  // This layout is deliberately static: only case studies and project filters initialise.
   initModalTriggers();
-  initReveal();
-  // the hammer replaces the dot+ring cursor entirely on the landing page (.hammer-cursor
-  // only exists in index.html's markup); every other page keeps the usual dot+ring.
-  if ($(".hammer-cursor")) initHammerPageCursor("#mini-carousel-stage"); else initCursor();
-  initMagnetic();
-  initHeader();
-  initMarquee();
-  initHeroHint();
-  initCharacterSequence();
-  // initCarousel() — the big personal-photo carousel is off the page for now (removed
-  // from index.html below the about section); CAROUSEL_IMAGES and the initCarousel()/
-  // initSurferCursor() functions are kept as-is in case it comes back later.
-  initAboutMe();
-  initMiniCarousel();
-  initBubbles();
-  initPageTransition();
+  $$(".editorial-filters button").forEach(button => button.addEventListener("click", () => {
+    $$(".editorial-filters button").forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+    $$(".project-row").forEach(row => { row.hidden = button.dataset.category !== "all" && row.dataset.cat !== button.dataset.category; });
+  }));
 });

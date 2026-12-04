@@ -9,30 +9,21 @@
 <title>About — EGD</title>
 <meta name="description" content="About EGD — a product design practice working across medical & accessibility, woodwork and graphic design.">
 <link rel="stylesheet" href="assets/style.css?v=211">
+<link rel="stylesheet" href="assets/editorial.css?v=1">
 </head>
-<body>
-  <div class="page-field-bg" aria-hidden="true"><canvas id="about-field-canvas"></canvas></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="page-transition" aria-hidden="true"><span class="pt-mark">EGD</span></div>
+<body class="editorial-page">
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header scrolled">
-    <div class="brand-lockup">
-      <a class="brand magnetic" href="index.html" data-strength="0.4" aria-label="EGD Designs — home">
-        <span class="brand-glow" aria-hidden="true"></span>
-        <img class="brand-logo" src="assets/egd-logo.png" alt="EGD" width="640" height="475">
-      </a>
-      <span class="brand-role">Designs</span>
-    </div>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" id="nav">
-      <a href="index.html"><span>Home</span></a>
-      <a href="work.html"><span>Selected Works</span></a>
-      <a href="about.html" class="active"><span>About</span></a>
-      <a href="contact.html"><span>Contact</span></a>
+  <header class="editorial-header">
+    <a class="editorial-brand" href="index.html" aria-label="EGD — home"><img src="assets/egd-logo.png" alt="EGD" width="640" height="475"></a>
+    <nav class="editorial-nav" aria-label="Main navigation">
+      <a href="work.html">(selected work)</a>
+      <a href="about.html">(about)</a>
+      <a class="contact-link" href="contact.html">(contact)</a>
     </nav>
   </header>
 
-  <main class="wrap page-top">
+  <main id="main" class="wrap page-top">
     <h1 class="reveal" style="max-width:15ch;color:var(--royal);font-size:clamp(1.5rem,4vw,3rem)">About me, e.g.d</h1>
     <p class="lead reveal" style="margin-top:28.8px;color:var(--royal)">I'm a 22 year old product designer from South London with lots of interests and hobbys. I love to surf, to box, to hike and I love to design.</p>
 
@@ -167,14 +158,6 @@
       </div>
     </div>
   </footer>
-
-  <script src="assets/effect-meadow-tricolor-green.js?v=1"></script>
-  <script>
-    (function(){
-      var c = document.getElementById('about-field-canvas');
-      if (c && window.EGDField) window.EGDField(c, { interactive:true, pointerTarget:document });
-    })();
-  </script>
-  <script src="assets/app.js?v=103"></script>
+  <script src="assets/app.js?v=editorial-1"></script>
 </body>
 </html>
