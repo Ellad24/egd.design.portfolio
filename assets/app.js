@@ -1,11 +1,11 @@
 /* =========================================================
-   EGD — interaction layer + content
+   EGD, interaction layer + content
    -----------------------------------------------------------
    ▸ To swap in real projects: edit the PROJECTS array below.
      Each entry drives the Work grid, the home "featured" strip,
      and its own case-study panel. Replace the `poster` with a
      real photo by giving the project an `image:"assets/…​.jpg"`
-     (the code will use it automatically — see makePoster()).
+     (the code will use it automatically, see makePoster()).
    ========================================================= */
 
 const PROJECTS = [
@@ -18,14 +18,14 @@ const PROJECTS = [
     year: "2025",
     role: "Product design · User research · Prototyping",
     duration: "3 months",                 // shown instead of Year/Role in the modal
-    client: "University of Brighton — proof of concept project",
+    client: "University of Brighton, proof of concept project",
     image: "assets/wall/01.jpg",          // real prototype photo
-    real: true,                           // real project — hides the "sample" note
+    real: true,                           // real project, hides the "sample" note
     subtitle: "A wearable obstacle-detection sensor that helps visually impaired people travel independently.",
-    blurb: "A lightweight, clothing-worn sensor that spots high and low obstacles with a camera and depth tracking, then speaks clear warnings — ‘upcoming bin to the left’ — through any Bluetooth earpiece.",
-    challenge: "Only a small fraction of visually impaired people use a guide cane — it reads the ground below the waist, snags and breaks in crowds, and carries a stigma. Guide dogs avoid obstacles rather than find them, and are scarce and costly. So most people lean on a friend or family member to get around, and many need help for every single journey.",
-    approach: "Grounded in RNIB data and first-hand user surveys, five concepts were explored — from lidar toe-clips to a body-worn camera sensor — and scored against the needs that actually mattered: comfort, weight, repairability and discretion. The chosen sensor detects both low and high obstacles at a user-set 5, 10 or 15-foot range and fixes to any garment with a damage-free magnet mount. A working prototype proves the pipeline end to end — camera capture at 30fps, on-device object detection, depth estimation, and natural spoken alerts.",
-    outcome: "A roughly 40g device that reads as everyday-wearable, not medical equipment. It is modular and repairable — a five-year battery that simply swaps out — weather-sealed to IP64, wirelessly charged through its recyclable ABS shell, and customisable with colour and sticker options so it can disappear into an outfit or stand out by choice. The aim throughout: give people back the confidence to travel spontaneously, and alone.",
+    blurb: "A lightweight, clothing-worn sensor that spots high and low obstacles with a camera and depth tracking, then speaks clear warnings, ‘upcoming bin to the left’, through any Bluetooth earpiece.",
+    challenge: "Only a small fraction of visually impaired people use a guide cane, it reads the ground below the waist, snags and breaks in crowds, and carries a stigma. Guide dogs avoid obstacles rather than find them, and are scarce and costly. So most people lean on a friend or family member to get around, and many need help for every single journey.",
+    approach: "Grounded in RNIB data and first-hand user surveys, five concepts were explored, from lidar toe-clips to a body-worn camera sensor, and scored against the needs that actually mattered: comfort, weight, repairability and discretion. The chosen sensor detects both low and high obstacles at a user-set 5, 10 or 15-foot range and fixes to any garment with a damage-free magnet mount. A working prototype proves the pipeline end to end, camera capture at 30fps, on-device object detection, depth estimation, and natural spoken alerts.",
+    outcome: "A roughly 40g device that reads as everyday-wearable, not medical equipment. It is modular and repairable, a five-year battery that simply swaps out, weather-sealed to IP64, wirelessly charged through its recyclable ABS shell, and customisable with colour and sticker options so it can disappear into an outfit or stand out by choice. The aim throughout: give people back the confidence to travel spontaneously, and alone.",
     tags: ["Accessibility", "Human factors", "Wearable design", "User research (RNIB)", "Computer vision", "Modular / repairable", "IP-rated enclosure", "Prototyping"],
     // pulled from her Stride report (design pages only); click any to enlarge
     gallery: [
@@ -34,18 +34,18 @@ const PROJECTS = [
       { src: "assets/stride/prod-sticker.png", cap: "Customised with the user’s own stickers", feature: true },
       { src: "assets/stride/prod-blue.png", cap: "The sensor and its two-part magnetic clothing clip" },
       { src: "assets/stride/prod-hand.png", cap: "Small enough to sit in the palm of the hand" },
-      { src: "assets/stride/page-21.jpg", cap: "Concept generation — the sensor explored on shoes, legs and clothing" },
+      { src: "assets/stride/page-21.jpg", cap: "Concept generation, the sensor explored on shoes, legs and clothing" },
       { src: "assets/stride/page-23.jpg", cap: "Exploring form, size and texture" },
-      { src: "assets/stride/page-11.jpg", cap: "Casing — technical drawings" },
+      { src: "assets/stride/page-11.jpg", cap: "Casing, technical drawings" },
       { src: "assets/stride/page-14.jpg", cap: "Internal components, packed into a ~40g shell" },
       { src: "assets/stride/page-15.jpg", cap: "Sealing the case to IP64 with a laser-cut gasket" },
       { src: "assets/stride/page-08.jpg", cap: "Camera lens, distance-setting button and attachment part B" },
       { src: "assets/stride/page-07.jpg", cap: "Clothing attachment part A and the power button" },
       { src: "assets/stride/page-26.jpg", cap: "Prototype tested on different clothing and in the rain" },
       { src: "assets/stride/page-27.jpg", cap: "Worn discreetly on everyday clothing" },
-      { src: "assets/stride/page-28.jpg", cap: "Customisation — colour and sticker options" },
-      { src: "assets/stride/proto-person.jpg", cap: "Working prototype — a person and chair, flagged with distance and direction" },
-      { src: "assets/stride/proto-room.jpg", cap: "Working prototype — objects identified across a room" }
+      { src: "assets/stride/page-28.jpg", cap: "Customisation, colour and sticker options" },
+      { src: "assets/stride/proto-person.jpg", cap: "Working prototype, a person and chair, flagged with distance and direction" },
+      { src: "assets/stride/proto-room.jpg", cap: "Working prototype, objects identified across a room" }
     ]
   },
   {
@@ -56,61 +56,61 @@ const PROJECTS = [
     tag: "Pool safety system",
     year: "2026",                         // still needed for the grid card even though duration drives the modal
     role: "Product design · Systems design · User research",
-    duration: "4 months",                 // Final Major Project — shown instead of Year/Role in the modal
-    client: "University of Brighton — final major project",
-    real: true,                           // real project — hides the "sample" note
-    image: "assets/glide/cam-red.png",    // the card poster + modal hero — real product photo
+    duration: "4 months",                 // Final Major Project, shown instead of Year/Role in the modal
+    client: "University of Brighton, final major project",
+    real: true,                           // real project, hides the "sample" note
+    image: "assets/glide/cam-red.png",    // the card poster + modal hero, real product photo
     subtitle: "A camera-tracking pool safety system that lets visually impaired swimmers swim independently, without relying on another person.",
-    blurb: "A pool safety system that tracks visually impaired swimmers by their patterned swim cap and warns them through bone-conduction headphones — ‘you’re drifting right’ — before they hit a lane rope, wall or another swimmer.",
-    challenge: "There are no designs in place to help visually impaired people swim independently and safely — even the Paralympic standard is a volunteer tapping swimmers with a foam-tipped stick. Visually impaired swimmers regularly hit lane barriers (trapping fingers in the casing), pool walls and other swimmers, causing injury as well as embarrassment. I watched my mum, who lost part of her sight to diabetic retinopathy, lose the ability to swim independently because nowhere is designed for her — and set out to build something she and the roughly 2 million people with sight loss in the UK could use. A survey of visually impaired swimmers backed this up: 62% rely on another person to help them access and enjoy a swim. Most surveyed swim to keep fit and healthy, and the remaining 40% swim to relax — these statistics underline both how much more visually impairment-friendly swimming needs to be, and how important swimming already is in a visually impaired person's daily life.",
-    approach: "Each swimmer wears a patterned swimming cap carrying ArUco tracking markers and a numbered pair of bone-conduction headphones, paired to each other through the Glide app so the system always knows who's who. Cameras mounted 2.5m above every lane track each cap's marker and feed a pool-side server, which watches for drift towards a barrier, wall or another swimmer and speaks a warning through that swimmer's own headphones — ‘you're drifting to your right’ — until they've corrected course.",
+    blurb: "A pool safety system that tracks visually impaired swimmers by their patterned swim cap and warns them through bone-conduction headphones, ‘you’re drifting right’, before they hit a lane rope, wall or another swimmer.",
+    challenge: "There are no designs in place to help visually impaired people swim independently and safely, even the Paralympic standard is a volunteer tapping swimmers with a foam-tipped stick. Visually impaired swimmers regularly hit lane barriers (trapping fingers in the casing), pool walls and other swimmers, causing injury as well as embarrassment. I watched my mum, who lost part of her sight to diabetic retinopathy, lose the ability to swim independently because nowhere is designed for her, and set out to build something she and the roughly 2 million people with sight loss in the UK could use. A survey of visually impaired swimmers backed this up: 62% rely on another person to help them access and enjoy a swim. Most surveyed swim to keep fit and healthy, and the remaining 40% swim to relax, these statistics underline both how much more visually impairment-friendly swimming needs to be, and how important swimming already is in a visually impaired person's daily life.",
+    approach: "Each swimmer wears a patterned swimming cap carrying ArUco tracking markers and a numbered pair of bone-conduction headphones, paired to each other through the Glide app so the system always knows who's who. Cameras mounted 2.5m above every lane track each cap's marker and feed a pool-side server, which watches for drift towards a barrier, wall or another swimmer and speaks a warning through that swimmer's own headphones, ‘you're drifting to your right’, until they've corrected course.",
     outcome: "A working proof of concept covering the full system end to end: a wall-mounted, POE-powered camera with an adjustable pivot mount and installation manual, a pool-side server and switch, and the cap-and-headphone pairing swimmers actually wear. Exhibited as a graduate degree show piece, aimed at replacing a companion or a volunteer with a stick with something that lets visually impaired swimmers train and swim on their own terms.",
     tags: ["Accessibility", "Human factors", "Computer vision", "ArUco marker tracking", "Bone conduction audio", "Wearable design", "Systems design", "Installation design"],
     gallery: [
       { src: "assets/glide/cam-red.png", cap: "The Glide camera, wall-mounted above the lane", feature: true },
-      { src: "assets/glide/tracking-view.png", cap: "What the camera sees — a swimmer tracked within the lane markers", feature: true },
+      { src: "assets/glide/tracking-view.png", cap: "What the camera sees, a swimmer tracked within the lane markers", feature: true },
       { src: "assets/glide/cap-front.jpg", cap: "Putting on the patterned, ArUco-marked swimming cap" },
       { src: "assets/glide/headphones.jpg", cap: "Fitting the numbered bone-conduction headphones" },
       { src: "assets/glide/cap-profile.jpg", cap: "Cap and headphones paired and ready to swim" },
       { src: "assets/glide/camera.jpg", cap: "The Glide camera" },
     ],
     // the real installation manual, rendered page-by-page from the actual PDF (assets/glide/manual)
-    // — opened as a page-flip booklet from the case-study modal (openBooklet(), .manual-trigger below)
+    //, opened as a page-flip booklet from the case-study modal (openBooklet(), .manual-trigger below)
     manual: [
-      { src: "assets/glide/manual/page-1.png", cap: "Glide — Installation Manual" },
-      { src: "assets/glide/manual/page-2.png", cap: "Components — wall mount, pivot joint, camera device, POE switch, pool-side server and Glide sign" },
+      { src: "assets/glide/manual/page-1.png", cap: "Glide, Installation Manual" },
+      { src: "assets/glide/manual/page-2.png", cap: "Components, wall mount, pivot joint, camera device, POE switch, pool-side server and Glide sign" },
       { src: "assets/glide/manual/page-3.png", cap: "Cameras have to be installed 2.5 metres / 8.2 feet above the pool surface" },
       { src: "assets/glide/manual/page-4.png", cap: "Run the POE cable through the groove on the back of the wall mount before drilling it into the wall" },
       { src: "assets/glide/manual/page-5.png", cap: "Loosen the nuts to adjust the pivot joint to the desired angle, then re-tighten and feed the POE cable through" },
       { src: "assets/glide/manual/page-6.png", cap: "Twist clockwise to secure the camera to the wall mount" },
       { src: "assets/glide/manual/page-7.png", cap: "Connect the POE cable to the camera via the port inside the device" },
       { src: "assets/glide/manual/page-8.png", cap: "Screw the Glide sign into the wall next to the camera, keeping the camera angle clear of it" },
-      { src: "assets/glide/manual/page-9.png", cap: "Connect the camera to power — the CAT 6 cable end goes into the POE switch" },
-      { src: "assets/glide/manual/page-10.png", cap: "Connect the POE switch to the server — the camera can now be set up and calibrated through the Glide app" },
+      { src: "assets/glide/manual/page-9.png", cap: "Connect the camera to power, the CAT 6 cable end goes into the POE switch" },
+      { src: "assets/glide/manual/page-10.png", cap: "Connect the POE switch to the server, the camera can now be set up and calibrated through the Glide app" },
     ],
     // the real process/technical portfolio, rendered page-by-page from the actual PDF
-    // (assets/glide/process) — opened as a second page-flip booklet, same as `manual`
+    // (assets/glide/process), opened as a second page-flip booklet, same as `manual`
     process: [
-      { src: "assets/glide/process/page-1.jpg", cap: "FMEA — a failure mode and effects analysis for the camera tracking device and power unit" },
-      { src: "assets/glide/process/page-2.jpg", cap: "Further research — surveying visually impaired members of Sight Support Worthing on how they currently navigate the pool" },
-      { src: "assets/glide/process/page-3.jpg", cap: "Design process — the first concept, a wearable sensor worn under the swimming cap" },
+      { src: "assets/glide/process/page-1.jpg", cap: "FMEA, a failure mode and effects analysis for the camera tracking device and power unit" },
+      { src: "assets/glide/process/page-2.jpg", cap: "Further research, surveying visually impaired members of Sight Support Worthing on how they currently navigate the pool" },
+      { src: "assets/glide/process/page-3.jpg", cap: "Design process, the first concept, a wearable sensor worn under the swimming cap" },
       { src: "assets/glide/process/page-4.jpg", cap: "Testing ultrasonic sensors for obstacle-detection range" },
       { src: "assets/glide/process/page-5.jpg", cap: "Testing RFID sensors and tag-to-reader range" },
       { src: "assets/glide/process/page-6.jpg", cap: "How UHF RFID tags on the lane divider could warn swimmers of drift" },
-      { src: "assets/glide/process/page-7.jpg", cap: "Camera tracking explored — early casing sketches and concepts" },
+      { src: "assets/glide/process/page-7.jpg", cap: "Camera tracking explored, early casing sketches and concepts" },
       { src: "assets/glide/process/page-8.jpg", cap: "3D-printed prototypes exploring how the camera module rotates and adjusts" },
-      { src: "assets/glide/process/page-9.jpg", cap: "Final camera design — material, mounting and sealing details" },
+      { src: "assets/glide/process/page-9.jpg", cap: "Final camera design, material, mounting and sealing details" },
       { src: "assets/glide/process/page-10.jpg", cap: "Early CAD renders of the camera and pivot mount" },
       { src: "assets/glide/process/page-11.jpg", cap: "Testing haptic feedback against audio announcements for alerting swimmers" },
       { src: "assets/glide/process/page-12.jpg", cap: "Tearing down market bone-conduction headphones to understand how they're made" },
-      { src: "assets/glide/process/page-13.jpg", cap: "Headphone design process — exploring forms, textures and Braille customisation" },
-      { src: "assets/glide/process/page-14.jpg", cap: "Adjustment concepts — strap and magnetic retention systems for the headphones" },
-      { src: "assets/glide/process/page-15.jpg", cap: "Final headphone model — materials, buttons and charging port" },
+      { src: "assets/glide/process/page-13.jpg", cap: "Headphone design process, exploring forms, textures and Braille customisation" },
+      { src: "assets/glide/process/page-14.jpg", cap: "Adjustment concepts, strap and magnetic retention systems for the headphones" },
+      { src: "assets/glide/process/page-15.jpg", cap: "Final headphone model, materials, buttons and charging port" },
       { src: "assets/glide/process/page-16.jpg", cap: "How the system identifies each swimmer, pairing cap pattern to headphones" },
       { src: "assets/glide/process/page-17.jpg", cap: "Swimming cap and headphones, worn together" },
       { src: "assets/glide/process/page-18.jpg", cap: "A range of swim cap patterns for swimmers to choose from" },
-      { src: "assets/glide/process/page-19.jpg", cap: "Camera tracking — how the four parts of the system work together" },
-      { src: "assets/glide/process/page-20.jpg", cap: "The Glide app — calibrating camera view and lanes for each pool" },
+      { src: "assets/glide/process/page-19.jpg", cap: "Camera tracking, how the four parts of the system work together" },
+      { src: "assets/glide/process/page-20.jpg", cap: "The Glide app, calibrating camera view and lanes for each pool" },
     ],
   },
   {
@@ -123,13 +123,13 @@ const PROJECTS = [
     duration: "2 weeks",
     role: "Furniture design · Woodworking",
     client: "Self-initiated",
-    real: true,                           // real project — hides the "sample" note
+    real: true,                           // real project, hides the "sample" note
     image: "assets/bobbin/sidetable3.jpg",
     subtitle: "A side table built entirely from scrap and offcut wood, turned into a talking piece as much as a bedside table.",
-    blurb: "A bedside table built from scrap and offcut timber rescued from my university's wood pile — hand-turned bobbin legs and a scalloped skirt to add more character.",
-    challenge: "I needed a bedside table, but didn't want another flat-pack piece that disappears into the room. The brief I set myself was to build something entirely from waste — nothing bought — that would earn its place as a talking piece, not just somewhere to put a lamp.",
-    approach: "Every piece of timber was rescued from my university's scrap pile and worked up after hours, in my own time. The legs were turned into a bobbin profile, and the skirt was cut with a matching scalloped edge — details that turn offcuts into something with presence. The whole piece was sanded, primed and taken through two rounds of white paint for a clean, considered finish over rescued wood.",
-    outcome: "A side table that cost nothing but time, and taught me more about turning, joinery and finishing than any brief could have. It did more for my confidence in the workshop than it looks like it should — and it's still the piece people ask about first.",
+    blurb: "A bedside table built from scrap and offcut timber rescued from my university's wood pile, hand-turned bobbin legs and a scalloped skirt to add more character.",
+    challenge: "I needed a bedside table, but didn't want another flat-pack piece that disappears into the room. The brief I set myself was to build something entirely from waste, nothing bought, that would earn its place as a talking piece, not just somewhere to put a lamp.",
+    approach: "Every piece of timber was rescued from my university's scrap pile and worked up after hours, in my own time. The legs were turned into a bobbin profile, and the skirt was cut with a matching scalloped edge, details that turn offcuts into something with presence. The whole piece was sanded, primed and taken through two rounds of white paint for a clean, considered finish over rescued wood.",
+    outcome: "A side table that cost nothing but time, and taught me more about turning, joinery and finishing than any brief could have. It did more for my confidence in the workshop than it looks like it should, and it's still the piece people ask about first.",
     tags: ["Scrap & offcut timber", "Wood turning", "Hand finishing", "Self-initiated", "Sustainable materials"],
     gallery: [
       { src: "assets/bobbin/sidetable1.jpg", cap: "The bobbin-turned legs, fresh off the lathe in the university workshop", feature: true },
@@ -157,7 +157,7 @@ const esc = (s) => String(s).replace(/[&<>"]/g, m => ({ "&":"&amp;","<":"&lt;","
    ========================================================= */
 function makePoster(p, ratio = "4 3") {
   if (p.image) {
-    return `<img src="${esc(p.image)}" alt="${esc(p.title)} — ${esc(p.category)}" style="width:100%;height:100%;object-fit:cover">`;
+    return `<img src="${esc(p.image)}" alt="${esc(p.title)}, ${esc(p.category)}" style="width:100%;height:100%;object-fit:cover">`;
   }
   const c = CATS[p.cat].color;
   const art = { medical: medicalArt, wood: woodArt, graphic: graphicArt }[p.cat](c);
@@ -209,7 +209,7 @@ function cardHTML(p, i) {
   const cat = CATS[p.cat];
   return `
   <a class="card reveal" href="#${p.id}" data-project="${p.id}" data-cat="${p.cat}"
-     style="transition-delay:${(i % 3) * 80}ms" aria-label="${esc(p.title)} — ${esc(p.category)}, view case study">
+     style="transition-delay:${(i % 3) * 80}ms" aria-label="${esc(p.title)}, ${esc(p.category)}, view case study">
     <div class="poster">
       <span class="index">${String(i + 1).padStart(2, "0")}</span>
       <span class="tagpill">${esc(p.tag)}</span>
@@ -296,7 +296,7 @@ function openLightbox(src, cap) {
 }
 
 /* =========================================================
-   Manual booklet — a page-flip viewer for a project's real
+   Manual booklet, a page-flip viewer for a project's real
    installation manual (rendered from the actual PDF, see
    Glide's `manual` array), opened from its case-study modal.
    Same lazy-singleton overlay pattern as openLightbox().
@@ -377,7 +377,7 @@ function openModal(id) {
         <img src="${esc(p.manual[0].src)}" alt="" loading="lazy">
         <span class="mo-text">
           <span class="mo-title">Look through the installation manual</span>
-          <span class="mo-sub">${p.manual.length} pages — camera mount, wiring and set-up</span>
+          <span class="mo-sub">${p.manual.length} pages, camera mount, wiring and set-up</span>
         </span>
         <span class="arrow" aria-hidden="true">→</span>
       </button>
@@ -388,12 +388,12 @@ function openModal(id) {
         <img src="${esc(p.process[0].src)}" alt="" loading="lazy">
         <span class="mo-text">
           <span class="mo-title">Look through the design process</span>
-          <span class="mo-sub">${p.process.length} pages — research, prototyping and technical development</span>
+          <span class="mo-sub">${p.process.length} pages, research, prototyping and technical development</span>
         </span>
         <span class="arrow" aria-hidden="true">→</span>
       </button>
     </div>` : ""}
-    ${p.real ? "" : `<div class="modal-note">Sample case study — replace this copy and drop in real project photos when ready.</div>`}`;
+    ${p.real ? "" : `<div class="modal-note">Sample case study, replace this copy and drop in real project photos when ready.</div>`}`;
   m.classList.add("open"); m.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
   $(".modal-close", m).focus();
@@ -540,7 +540,7 @@ function initHeroHint() {
 }
 
 /* =========================================================
-   Carousel (home) — an INTERACTIVE 3D curved carousel. Images
+   Carousel (home), an INTERACTIVE 3D curved carousel. Images
    are placed around a cylinder (the ring); you DRAG / swipe (or
    use arrow keys) to rotate it and it snaps to the nearest card.
    Centre card faces forward; sides rotate back in perspective.
@@ -568,7 +568,7 @@ const CAROUSEL_IMAGES = [   // me, my designs, my experiences
    The 3D drag-rotate-snap carousel mechanic, extracted so it can
    drive more than one instance (the big work carousel further
    down the page, and the mini one on the landing page). Nothing
-   about the math/interaction changed from the original — just
+   about the math/interaction changed from the original, just
    parameterized instead of hardcoded to #carousel-stage/#carousel-ring.
    --------------------------------------------------------- */
 function initCarouselInstance({
@@ -666,7 +666,7 @@ function initCarouselInstance({
   stage.addEventListener("pointermove", e => { if (dragging) { move(e.clientX); e.preventDefault(); } });
   stage.addEventListener("pointerup", up);
   stage.addEventListener("pointercancel", up);
-  // click shouldn't count as a drag; nothing to do — cards aren't links (yet)
+  // click shouldn't count as a drag; nothing to do, cards aren't links (yet)
 
   // keyboard: arrow keys step one card at a time
   stage.addEventListener("keydown", e => {
@@ -683,10 +683,10 @@ function initCarouselInstance({
 }
 
 /* ---- the surfer as the BIG carousel's drag cursor only (fine pointers only) ---- */
-// she lives at body level (position:fixed, raw viewport coords — same space as the
+// she lives at body level (position:fixed, raw viewport coords, same space as the
 // site's dot/ring cursor): inside a stage, its perspective would hijack her fixed
 // containing block. body.surfer-zone hides the dot/ring while she's out. Kept specific
-// to the one big carousel — sharing her across two stages would mean both fighting over
+// to the one big carousel, sharing her across two stages would mean both fighting over
 // the same fixed <img> and the same body class.
 function initSurferCursor(stageSel) {
   const stage = $(stageSel);
@@ -713,12 +713,12 @@ function initCarousel() {
 }
 
 /* ---- the hammer as the WHOLE landing page's cursor (fine pointers only) ---- */
-// replaces the dot+ring cursor entirely on index.html — see the boot sequence below,
+// replaces the dot+ring cursor entirely on index.html, see the boot sequence below,
 // which calls this instead of initCursor() there. .hammer-cursor only exists in
 // index.html's markup, so this is naturally a no-op if it's ever called elsewhere.
 // Same body-level, position:fixed pattern as the retired surfer-cursor. The swing is
 // tied specifically to pressing on the mini carousel's stage (stageSel), not just any
-// click on the page — everywhere else the hammer just tracks the pointer, unrotated.
+// click on the page, everywhere else the hammer just tracks the pointer, unrotated.
 function initHammerPageCursor(stageSel) {
   if (reduced || matchMedia("(pointer: coarse)").matches) return;
   const hammer = $(".hammer-cursor");
@@ -740,16 +740,16 @@ function initHammerPageCursor(stageSel) {
 }
 
 /* =========================================================
-   Work teaser — one project at a time on the landing page, photo +
+   Work teaser, one project at a time on the landing page, photo +
    caption together, auto-advancing with a swoosh-left transition.
    Pulls straight from PROJECTS (same data driving work.html) via
-   makePoster(), so nothing here is fabricated — Stride shows its
+   makePoster(), so nothing here is fabricated, Stride shows its
    real photo, the rest show the same generated poster art used on
    the Work grid.
    ========================================================= */
 /* a mini version of the big drag-rotate-snap carousel above, showing PROJECTS instead of
    personal photos, with a caption underneath synced to whichever card is front-facing.
-   Same mechanic (initCarouselInstance), just smaller and with a caption callback — no
+   Same mechanic (initCarouselInstance), just smaller and with a caption callback, no
    auto-advance, exactly like the big one: purely drag/keyboard driven. */
 function initMiniCarousel() {
   const caption = $("#mini-carousel-caption");
@@ -767,18 +767,18 @@ function initMiniCarousel() {
 }
 
 /* =========================================================
-   Bubble navigation — pop-in + lazy field init (home only)
+   Bubble navigation, pop-in + lazy field init (home only)
    ========================================================= */
 function initBubbles() {
   // document-wide (not scoped to .bubbles) so it also covers .intro-work-bubble (the
   // egd-badge Selected Works button), which used to get its reveal manually from
-  // initAboutMe() once the typed intro finished — now that intro copy is static, this
+  // initAboutMe() once the typed intro finished, now that intro copy is static, this
   // scroll-reveal is the only trigger it needs. Selected by class name directly since
   // .intro-work-bubble no longer also carries the .bubble class.
   const bubbles = $$(".bubble, .intro-work-bubble");
   if (!bubbles.length) return;
 
-  // reveal each bubble as it scrolls into view — one after another
+  // reveal each bubble as it scrolls into view, one after another
   const bubbleIO = new IntersectionObserver((entries, obs) => {
     entries.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add("is-in"); obs.unobserve(en.target); }
@@ -819,13 +819,13 @@ function initPageTransition() {
 }
 
 /* =========================================================
-   About lines — four beats typed in sequence under "Hi, I'm Ella":
-     1. "I try my hand at many things: surfing, hiking, boxing" — hobby words as <b>,
+   About lines, four beats typed in sequence under "Hi, I'm Ella":
+     1. "I try my hand at many things: surfing, hiking, boxing", hobby words as <b>,
         each's photo sliding into the strip only once the WHOLE sentence lands.
      2. the "biggest passion is design" paragraph.
      3. "Check out my work below".
      4. the Selected Works flower fades in underneath (relocated here from the bubble
-        nav — see .intro-cta in index.html).
+        nav, see .intro-cta in index.html).
    -----------------------------------------------------------
    One typewriter engine (typeSegs) drives all three lines; each line's own caret
    blinks only while IT is being typed, then hands off to the next.
@@ -848,7 +848,7 @@ function initAboutMe() {
     { t: ", " },
     { t: "boxing", b: true },
   ];
-  const LINE2 = "But my biggest passion is design, hence why I created EGD Designs — "
+  const LINE2 = "But my biggest passion is design, hence why I created EGD Designs, "
     + "a place to showcase all of my work, from medical and accessibility design to "
     + "woodworking and casting, all made in my London-based studio.";
   const LINE3 = "Check out my work below";
@@ -861,7 +861,7 @@ function initAboutMe() {
   }
 
   if (reduced) {
-    // no typing, no slide — build every line in its finished state at once
+    // no typing, no slide, build every line in its finished state at once
     SEGS.forEach(seg => {
       const el = document.createElement(seg.b ? "b" : "span");
       el.textContent = seg.t;
@@ -918,28 +918,28 @@ function initAboutMe() {
     if (!typed3) return;
     if (caret3) caret3.classList.add("is-on");
     typePlain(typed3, LINE3, () => {
-      // caret3 keeps blinking — final state of the sequence
+      // caret3 keeps blinking, final state of the sequence
       if (cta) setTimeout(() => cta.classList.add("is-in"), 250);
     });
   }
 
-  // starts once the hero has settled — the words' stagger tops out ~0.9s and the
+  // starts once the hero has settled, the words' stagger tops out ~0.9s and the
   // character's drop+bounce ends at ~1.3s (.2s delay + 1.1s), so pick up just after that
   setTimeout(line1, 1400);
 }
 
 /* =========================================================
-   Intro character — a fall/turn/throw sequence stitched from three separate GIFs
+   Intro character, a fall/turn/throw sequence stitched from three separate GIFs
    (CSS animations can't splice GIF playback, so this drives it by swapping the <img>
-   src on a timer). No walking stage any more — she falls, turns to profile, then
+   src on a timer). No walking stage any more, she falls, turns to profile, then
    throws, all without leaving her flex position. The throw clip is
-   pokemon-ball-throw.gif — built from a supplied "catch" clip (ball approaches from a
+   pokemon-ball-throw.gif, built from a supplied "catch" clip (ball approaches from a
    distance into her hand) by extracting its 5 frames and re-encoding them in REVERSE
    order, which reads as a throw instead (hand → ball leaves → flies off → idle). 5
    frames * 0.2s = 1000ms, shorter than the old throw-paper.gif's 1800ms, so the
    downstream cues (character-vanish, intro-photo-spin-in) moved up to t=3.7s to match.
    Durations otherwise mirror each GIF's own frame count * 0.2s exactly (falling.gif's
-   last frame — the wave — is patched to hold 0.7s instead of 0.2s, so the wave itself
+   last frame, the wave, is patched to hold 0.7s instead of 0.2s, so the wave itself
    reads for longer: 2300ms total, not 1800), so the swap lands right as the previous
    clip's last frame would have looped. Settles on the static character-south.png once
    the throw clip finishes, matching the vanish + photo-reveal cues in style.css
@@ -948,7 +948,7 @@ function initAboutMe() {
 function initCharacterSequence() {
   const img = document.querySelector(".intro-character img");
   if (!img) return;
-  // skip straight to her resting pose — no fall/turn/throw to sit through
+  // skip straight to her resting pose, no fall/turn/throw to sit through
   if (reduced) { img.src = "assets/character-south.png"; return; }
   const stages = [
     { src: "assets/character-falling.gif", dur: 2300 },
@@ -956,7 +956,7 @@ function initCharacterSequence() {
     { src: "assets/pokemon-ball-throw.gif?v=2", dur: 1000 },
   ];
   // preload every stage (plus the resting pose) as soon as the sequence starts, in
-  // parallel with the page's other images — on a real network (unlike a local/cached
+  // parallel with the page's other images, on a real network (unlike a local/cached
   // dev server) fetching a GIF from scratch can take longer than a short stage's own
   // display window (character-rotating.gif's is only 400ms), so without this the
   // browser aborts that fetch mid-flight the instant the next stage's src swap fires
