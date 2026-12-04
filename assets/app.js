@@ -140,9 +140,9 @@ const PROJECTS = [
 ];
 
 const CATS = {
-  medical: { label: "Medical & Accessibility", color: "#222222" },
-  wood:    { label: "Woodwork",                color: "#222222" },
-  graphic: { label: "Graphic",                 color: "#222222" }
+  medical: { label: "Medical & Accessibility", color: "#2340c8" },
+  wood:    { label: "Woodwork",                color: "#b5623a" },
+  graphic: { label: "Graphic",                 color: "#6b4de6" }
 };
 
 /* ---------- tiny helpers ---------- */
