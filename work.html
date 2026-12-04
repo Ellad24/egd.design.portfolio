@@ -1,65 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Selected Works — EGD</title>
-<meta name="description" content="Selected work by EGD — medical & accessibility products, woodwork and graphic design.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=210">
-</head>
-<body>
-  <div class="page-field-bg" aria-hidden="true"><canvas id="work-field-canvas"></canvas></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="page-transition" aria-hidden="true"><span class="pt-mark">EGD</span></div>
-
-  <header class="site-header scrolled">
-    <div class="brand-lockup">
-      <a class="brand magnetic" href="index.html" data-strength="0.4" aria-label="EGD Designs — home">
-        <span class="brand-glow" aria-hidden="true"></span>
-        <img class="brand-logo" src="assets/egd-logo.png" alt="EGD" width="640" height="475">
-      </a>
-      <span class="brand-role">Designs</span>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selected work, EGD</title><meta name="description" content="Ella Grace Deighton, product design, accessibility and furniture. Selected projects: Glide, Stride and Bobbin Sidetable.">
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=211"><link rel="stylesheet" href="assets/editorial.css?v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&display=swap" rel="stylesheet">
+</head><body class="editorial-page">
+<a class="skip-link" href="#main">Skip to projects</a>
+<header class="editorial-header">
+    <div class="editorial-lockup">
+      <a class="editorial-brand" href="index.html" aria-label="EGD, home"><img src="assets/egd-logo.png" alt="EGD" width="640" height="475"></a>
+      <svg class="masthead-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="50.00,0.00 58.80,28.75 85.36,14.64 71.25,41.20 100.00,50.00 71.25,58.80 85.36,85.36 58.80,71.25 50.00,100.00 41.20,71.25 14.64,85.36 28.75,58.80 0.00,50.00 28.75,41.20 14.64,14.64 41.20,28.75"/></svg>
+      <a class="masthead-design" href="index.html" aria-label="EGD Design, home">DESIGN</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" id="nav">
-      <a href="index.html"><span>Home</span></a>
-      <a href="work.html" class="active"><span>Selected Works</span></a>
-      <a href="about.html"><span>About</span></a>
-      <a href="contact.html"><span>Contact</span></a>
+    <nav class="editorial-nav" aria-label="Main navigation">
+      <a href="work.html">(projects)</a>
+      <a href="about.html">(about)</a>
+      <a class="contact-link" href="contact.html">(contact)</a>
     </nav>
   </header>
-
-  <main class="wrap page-top">
-    <p class="eyebrow reveal">Selected work</p>
-    <h1 class="reveal" style="color:var(--royal)">Things I've made,<br>and who they're for.</h1>
-    <p class="lead reveal" style="margin-top:24px;color:var(--royal)">Three projects across two disciplines. Every one starts with a real person and a real constraint — then gets made until it works. Click any project for the full story.</p>
-
-    <div class="filter-bar" id="filter-bar"></div>
-    <div class="grid" id="work-grid"></div>
-  </main>
-
-  <footer class="site-footer" style="margin-top:60px">
-    <div class="wrap">
-      <div class="footer-top">
-        <p class="big">Curious about a project in more depth?</p>
-        <a class="btn btn-primary magnetic" href="contact.html" data-strength="0.3">Contact me <span class="arrow">→</span></a>
-      </div>
-      <div class="footer-bottom">
-        <span>&copy; <span id="yr"></span> EGD</span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/effect-meadow-tricolor-green.js?v=1"></script>
-  <script>
-    (function(){
-      var c = document.getElementById('work-field-canvas');
-      if (c && window.EGDField) window.EGDField(c, { interactive:true, pointerTarget:document });
-    })();
-  </script>
-  <script src="assets/app.js?v=103"></script>
-</body>
-</html>
+<main id="main" class="editorial-main"><h1 class="sr-only">Selected projects by Ella Grace Deighton</h1><div class="editorial-filters" aria-label="Filter projects"><button data-category="all" aria-pressed="true">All projects</button><button data-category="medical" aria-pressed="false">Product &amp; accessibility</button><button data-category="wood" aria-pressed="false">Furniture</button></div><article class="project-row" data-cat="medical" aria-labelledby="title-glide">
+  <div class="project-images"><a class="project-image image-1 contain" href="#glide" data-project="glide" aria-label="Glide: Glide camera and adjustable wall mount. Open case study"><img src="assets/glide/cam-red.png" alt="Glide camera and adjustable wall mount" fetchpriority="high" width="900" height="900"></a><a class="project-image image-2 cover" href="#glide" data-project="glide" aria-label="Glide: Patterned swim cap used to track a swimmer. Open case study"><img src="assets/glide/cap-front.jpg" alt="Patterned swim cap used to track a swimmer" loading="lazy" width="900" height="900"></a><a class="project-image image-3 cover" href="#glide" data-project="glide" aria-label="Glide: Glide bone-conduction headphones. Open case study"><img src="assets/glide/headphones.jpg" alt="Glide bone-conduction headphones" loading="lazy" width="900" height="900"></a></div>
+  <div class="project-caption"><div><p class="project-number">01. / 2026</p><h2 id="title-glide">Glide</h2><p class="project-tag">Pool safety system</p><p class="project-discipline">Product design / accessibility</p></div><a class="project-more" href="#glide" data-project="glide">(view project)</a></div>
+</article>
+<article class="project-row" data-cat="medical" aria-labelledby="title-stride">
+  <div class="project-images"><a class="project-image image-1 contain" href="#stride" data-project="stride" aria-label="Stride: Stride wearable obstacle-detection sensor. Open case study"><img src="assets/stride/prod-white.png" alt="Stride wearable obstacle-detection sensor" loading="lazy" width="900" height="900"></a><a class="project-image image-2 contain" href="#stride" data-project="stride" aria-label="Stride: Stride sensor held in the palm of a hand. Open case study"><img src="assets/stride/prod-hand.png" alt="Stride sensor held in the palm of a hand" loading="lazy" width="900" height="900"></a><a class="project-image image-3 contain" href="#stride" data-project="stride" aria-label="Stride: Stride sensor and magnetic clothing attachment. Open case study"><img src="assets/stride/prod-blue.png" alt="Stride sensor and magnetic clothing attachment" loading="lazy" width="900" height="900"></a></div>
+  <div class="project-caption"><div><p class="project-number">02. / 2025</p><h2 id="title-stride">Stride</h2><p class="project-tag">Wearable travel aid</p><p class="project-discipline">Product design / accessibility</p></div><a class="project-more" href="#stride" data-project="stride">(view project)</a></div>
+</article>
+<article class="project-row" data-cat="wood" aria-labelledby="title-bobbin">
+  <div class="project-images"><a class="project-image image-1 cover" href="#bobbin" data-project="bobbin" aria-label="Bobbin Sidetable: Finished Bobbin Sidetable beside a bed. Open case study"><img src="assets/bobbin/sidetable3.jpg" alt="Finished Bobbin Sidetable beside a bed" loading="lazy" width="900" height="900"></a><a class="project-image image-2 cover" href="#bobbin" data-project="bobbin" aria-label="Bobbin Sidetable: Bobbin legs being made in the workshop. Open case study"><img src="assets/bobbin/sidetable1.jpg" alt="Bobbin legs being made in the workshop" loading="lazy" width="900" height="900"></a><a class="project-image image-3 cover" href="#bobbin" data-project="bobbin" aria-label="Bobbin Sidetable: Bobbin Sidetable sanded and primed. Open case study"><img src="assets/bobbin/sidetable2.jpg" alt="Bobbin Sidetable sanded and primed" loading="lazy" width="900" height="900"></a></div>
+  <div class="project-caption"><div><p class="project-number">03. / 2026</p><h2 id="title-bobbin">Bobbin Sidetable</h2><p class="project-tag">Furniture from offcut timber</p><p class="project-discipline">Furniture design / craft</p></div><a class="project-more" href="#bobbin" data-project="bobbin">(view project)</a></div>
+</article>
+</main>
+<footer class="editorial-footer"><span>Ella Grace Deighton · Product designer</span><a href="mailto:ella.g.deighton@gmail.com">ella.g.deighton@gmail.com</a><span>© <span id="yr"></span> EGD</span></footer>
+<script src="assets/app.js?v=editorial-1"></script>
+</body></html>
