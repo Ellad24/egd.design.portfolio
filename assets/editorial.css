@@ -77,3 +77,10 @@ html{scroll-behavior:auto}
 @media(max-width:1000px){.editorial-header{flex-wrap:wrap;gap:14px}.editorial-nav{flex-basis:100%;padding-top:8px;padding-bottom:0}.editorial-lockup{gap:16px}}
 @media(max-width:600px){.editorial-lockup{gap:12px}.masthead-design{font-size:clamp(32px,10.5vw,56px)}.editorial-page .masthead-star{width:22px;height:22px}.editorial-nav{flex-wrap:nowrap;justify-content:space-between}.editorial-nav .contact-link{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){.editorial-page .masthead-star{animation:none!important}}
+
+/* Masthead inset and right-aligned navigation. */
+.editorial-lockup{margin-left:1em}
+.editorial-nav{flex:0 0 auto;margin-left:auto;justify-content:flex-end}
+.editorial-nav .contact-link{margin-left:0}
+@media(max-width:1000px){.editorial-nav{flex-basis:auto;margin-left:auto;justify-content:flex-end}}
+@media(max-width:600px){.editorial-nav{flex-basis:100%;margin-left:auto;justify-content:flex-end;gap:20px}.editorial-nav .contact-link{margin-left:0}}
