@@ -71,11 +71,11 @@ html{scroll-behavior:auto}
 /* Reference-inspired masthead. The source lettering is raster artwork;
    EB Garamond supplies a close live-text serif match, only for DESIGN. */
 .editorial-lockup{display:flex;align-items:center;gap:18px;flex:none;min-width:0}
-.masthead-design{font-family:"EB Garamond",Garamond,Georgia,serif;font-size:clamp(44px,5.3vw,72px);font-weight:600;line-height:.95;letter-spacing:-.055em;color:var(--royal);display:block}
+.masthead-design{font-family:"EB Garamond",Garamond,Georgia,serif;font-size:clamp(36px,4.3vw,56px);font-weight:600;line-height:.95;letter-spacing:-.055em;color:var(--royal);display:block}
 .editorial-page .masthead-star{display:block;flex:none;width:30px;height:30px;fill:var(--royal);transform-origin:center;animation:masthead-star-turn 12s linear infinite!important}
 @keyframes masthead-star-turn{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 @media(max-width:1000px){.editorial-header{flex-wrap:wrap;gap:14px}.editorial-nav{flex-basis:100%;padding-top:8px;padding-bottom:0}.editorial-lockup{gap:16px}}
-@media(max-width:600px){.editorial-lockup{gap:12px}.masthead-design{font-size:clamp(28px,8.7vw,48px)}.editorial-page .masthead-star{width:22px;height:22px}.editorial-nav{flex-wrap:nowrap;justify-content:space-between}.editorial-nav .contact-link{margin-left:auto}}
+@media(max-width:600px){.editorial-lockup{gap:12px}.masthead-design{font-size:clamp(24px,7vw,40px)}.editorial-page .masthead-star{width:22px;height:22px}.editorial-nav{flex-wrap:nowrap;justify-content:space-between}.editorial-nav .contact-link{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){.editorial-page .masthead-star{animation:none!important}}
 
 /* Masthead inset and right-aligned navigation. */
