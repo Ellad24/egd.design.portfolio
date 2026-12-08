@@ -84,3 +84,6 @@ html{scroll-behavior:auto}
 .editorial-nav .contact-link{margin-left:0}
 @media(max-width:1000px){.editorial-nav{flex-basis:auto;margin-left:auto;justify-content:flex-end}}
 @media(max-width:600px){.editorial-nav{flex-basis:100%;margin-left:auto;justify-content:flex-end;gap:20px}.editorial-nav .contact-link{margin-left:0}}
+
+/* Italic page names in the top navigation. */
+.editorial-nav a{font-style:italic}
