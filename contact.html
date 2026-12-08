@@ -1,38 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@1&amp;display=swap" rel="stylesheet">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact — EGD</title>
+<title>Contact, EGD</title>
 <meta name="description" content="Get in touch with EGD for product, accessibility, woodwork and graphic design projects.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=210">
+<link rel="stylesheet" href="assets/style.css?v=211">
+<link rel="stylesheet" href="assets/editorial.css?v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&display=swap" rel="stylesheet">
 </head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="page-transition" aria-hidden="true"><span class="pt-mark">EGD</span></div>
+<body class="editorial-page">
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header scrolled">
-    <div class="brand-lockup">
-      <a class="brand magnetic" href="index.html" data-strength="0.4" aria-label="EGD Designs — home">
-        <span class="brand-glow" aria-hidden="true"></span>
-        <img class="brand-logo" src="assets/egd-logo.png" alt="EGD" width="640" height="475">
-      </a>
-      <span class="brand-role">Designs</span>
+  <header class="editorial-header">
+    <div class="editorial-lockup">
+      <a class="editorial-brand" href="index.html" aria-label="EGD, home"><img src="assets/egd-logo.png" alt="EGD" width="640" height="475"></a>
+      <svg class="masthead-star" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="50.00,0.00 58.80,28.75 85.36,14.64 71.25,41.20 100.00,50.00 71.25,58.80 85.36,85.36 58.80,71.25 50.00,100.00 41.20,71.25 14.64,85.36 28.75,58.80 0.00,50.00 28.75,41.20 14.64,14.64 41.20,28.75"/></svg>
+      <a class="masthead-design" href="index.html" aria-label="EGD Design, home">DESIGN</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" id="nav">
-      <a href="index.html"><span>Home</span></a>
-      <a href="work.html"><span>Selected Works</span></a>
-      <a href="about.html"><span>About</span></a>
-      <a href="contact.html" class="active"><span>Contact</span></a>
+    <nav class="editorial-nav" aria-label="Main navigation">
+      <a href="work.html">(projects)</a>
+      <a href="about.html">(about)</a>
+      <a class="contact-link" href="contact.html">(contact)</a>
     </nav>
   </header>
 
-  <main class="wrap page-top">
-    <h1 class="reveal" style="color:var(--royal)">Contact me.<br><span style="font-size:clamp(1.14rem,2vw,1.5rem);font-weight:500">I'd love to hear from you.</span></h1>
+  <main id="main" class="wrap page-top">
+    <h1 class="reveal" style="color:var(--royal)">Get in touch</h1>
 
     <div class="contact-grid">
       <div class="reveal">
@@ -56,6 +54,6 @@
     </div>
   </footer>
 
-  <script src="assets/app.js?v=103"></script>
+  <script src="assets/app.js?v=editorial-1"></script>
 </body>
 </html>
