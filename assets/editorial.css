@@ -87,3 +87,8 @@ html{scroll-behavior:auto}
 
 /* Italic page names in the top navigation. */
 .editorial-nav a{font-style:italic}
+
+/* Keep surfing, boxing and hiking together without a wrapped third photo. */
+.editorial-page .hobby-list-bottom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.editorial-page .hobby-list-bottom .hobby-item{width:auto;min-width:0}
+.editorial-page .timeline .tl-year,.editorial-page .timeline .tl-desc{color:var(--royal)}
