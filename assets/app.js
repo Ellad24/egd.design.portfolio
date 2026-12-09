@@ -133,7 +133,6 @@ const PROJECTS = [
     tags: ["Scrap & offcut timber", "Wood turning", "Hand finishing", "Self-initiated", "Sustainable materials"],
     gallery: [
       { src: "assets/bobbin/sidetable1.jpg", cap: "The bobbin-turned legs, fresh off the lathe in the university workshop", feature: true },
-      { src: "assets/bobbin/sidetable2.jpg", cap: "Sanded and primed, ready for its first coat of white paint" },
       { src: "assets/bobbin/sidetable3.jpg", cap: "Finished and in use, bedside", feature: true },
     ],
   },
